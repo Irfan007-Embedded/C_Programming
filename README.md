@@ -1,27 +1,20 @@
-# 💻 C & Embedded C Programming Practice
+# 💻 C Programming
 
-Welcome to my **C & Embedded C Programming** repository! This repository contains a structured, topic-wise collection of practice programs covering core C concepts and low-level fundamentals essential for Embedded Systems.
+A structured collection of C programs covering pointers, memory management, data structures, and core problem-solving concepts.
 
----
+## 📂 Completed Topics
 
-## 📂 Completed Topics Index
-
-| Sr. No. | Topic | Key Concepts Covered | File Name |
+| Sr. No. | Topic | Concepts Covered | Source File |
 | :---: | :--- | :--- | :--- |
 | 1 | **Pointers** | Pointer basics, pointer arithmetic, double pointers, arrays & pointers | [`Pointers_all_code.c`](./Pointers_all_code.c) |
 
----
-
-## 🛠️ How to Compile & Run
-
-1. **Uncomment a Program:** Each `.c` file contains multiple standalone programs enclosed within multi-line comments (`/* ... */`). Remove the `/*` and `*/` markers around the specific program you want to run.
-2. **Compile & Execute using GCC:**
-   ```bash
-   gcc filename.c -o output
-   ./output
-   ```
-
----
+## ⚙️ How to Run
+Each `.c` file contains multiple standalone programs inside multi-line comments (`/* ... */`). Uncomment any one program block and compile using GCC:
+```bash
+gcc Pointers_all_code.c -o app
+./app
+```
 
 ## 👨‍💻 Author
-* **Irfan** — Embedded Systems Learner & C Developer ([GitHub Profile](https://github.com))
+**Irfan** — [GitHub Profile](https://github.com)
+
