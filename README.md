@@ -6,7 +6,11 @@ A structured collection of C programs covering pointers, memory management, data
 
 | Sr. No. | Topic | Concepts Covered | Source File |
 | :---: | :--- | :--- | :--- |
-| 1 | **Pointers** | Pointer basics, pointer arithmetic, double pointers, arrays & pointers | [`Pointers_all_code.c`](./Pointers_all_code.c) |
+| 1 | **Pointers** | Pointer basics, pointer 
+arithmetic, double pointers, arrays & pointers | [`Pointers_all_code.c`](./Pointers_all_code.c) |
+
+| 2 | **Assignment Operators** | Simple (`=`) and compound assignment (`+=`, `-=`, `*=`, `/=`, `%=`, `&=`, `|=`, `^=`) | [`Assignment_Operators_all_code.c`](./Assignment_Operators_all_code.c) |
+
 
 ## ⚙️ How to Run
 Each `.c` file contains multiple standalone programs inside multi-line comments (`/* ... */`). Uncomment any one program block and compile using GCC:
@@ -17,4 +21,5 @@ gcc Pointers_all_code.c -o app
 
 ## 👨‍💻 Author
 **Irfan** — [GitHub Profile](https://github.com)
+
 
