@@ -1,21 +1,18 @@
 # 💻 C Programming
 
-A structured collection of C programs covering pointers, memory management, data structures, and core problem-solving concepts.
+A structured collection of C programs covering pointers, assignment operators, ternary logic, and bitwise operations.
 
 ## 📂 Completed Topics
 
 | Sr. No. | Topic | Concepts Covered | Source File |
 | :---: | :--- | :--- | :--- |
-| 1 | **Pointers** | Pointer basics, pointer 
-arithmetic, double pointers, arrays & pointers | [`Pointers_all_code.c`](./Pointers_all_code.c) |
-
-| 2 | **Assignment Operators** | Simple (`=`) and compound assignment (`+=`, `-=`, `*=`, `/=`, `%=`, `&=`, `|=`, `^=`) | [`Assignment_Operators_all_code.c`](./Assignment_Operators_all_code.c) |
-| 3 | **Ternary Operator** | Conditional operator (`? :`), nested ternary, inline decision making | [`Ternary_Operator_all_code.c`](./Ternary_Operator_all_code.c) |
-
-
+| 1 | **Pointers** | Basics, arithmetic, double pointers, arrays | [`Pointers_all_code.c`](./Pointers_all_code.c) |
+| 2 | **Assignment Operators** | Simple & compound operators (`+=`, `-=`, `&=`, etc.) | [`Assignment_Operators_all_code.c`](./Assignment_Operators_all_code.c) |
+| 3 | **Ternary Operator** | Conditional (`? :`) & nested inline decisions | [`Ternary_Operator_all_code.c`](./Ternary_Operator_all_code.c) |
+| 4 | **Bitwise Operators** | `&`, `|`, `^`, `~`, shifts (`<<`, `>>`), and masking | [`Bitwise_Operators_all_code.c`](./Bitwise_Operators_all_code.c) |
 
 ## ⚙️ How to Run
-Each `.c` file contains multiple standalone programs inside multi-line comments (`/* ... */`). Uncomment any one program block and compile using GCC:
+Uncomment any code block inside the respective `.c` file and compile via GCC:
 ```bash
 gcc Pointers_all_code.c -o app
 ./app
@@ -23,5 +20,4 @@ gcc Pointers_all_code.c -o app
 
 ## 👨‍💻 Author
 **Irfan** — [GitHub Profile](https://github.com)
-
 
