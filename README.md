@@ -10,6 +10,7 @@ A structured collection of C programs covering pointers, assignment operators, t
 | 2 | **Assignment Operators** | Simple & compound operators (`+=`, `-=`, `&=`, etc.) | [`Assignment_Operators_all_code.c`](./Assignment_Operators_all_code.c) |
 | 3 | **Ternary Operator** | Conditional (`? :`) & nested inline decisions | [`Ternary_Operator_all_code.c`](./Ternary_Operator_all_code.c) |
 | 4 | **Bitwise Operators** | `&`, `|`, `^`, `~`, shifts (`<<`, `>>`), and masking | [`Bitwise_Operators_all_code.c`](./Bitwise_Operators_all_code.c) |
+| 5 | **Conditional Statements** | `if`, `if-else`, `else-if` ladder, nested conditions | [`If_Else_all_code.c`](./If_Else_all_code.c) |
 
 ## ⚙️ How to Run
 Uncomment any code block inside the respective `.c` file and compile via GCC:
@@ -20,4 +21,5 @@ gcc Pointers_all_code.c -o app
 
 ## 👨‍💻 Author
 **Irfan** — [GitHub Profile](https://github.com)
+
 
