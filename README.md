@@ -15,6 +15,9 @@ A structured collection of C programs covering pointers, assignment operators, t
 | 7 | **For Loop** | Entry-controlled iteration, series, counters, delay loops | [`For_Loop_all_code.c`](./For_Loop_all_code.c) |
 | 8 | **While & Do-While Loop** | Condition-based loops, digit extraction, exit-controlled logic | [`While_Loop_all_code.c`](./While_Loop_all_code.c) |
 | 9 | **Functions** | Function prototypes, all 4 call/return types, recursion | [`Functions_all_code.c`](./Functions_all_code.c) |
+| 10 | **1D Arrays** | Array traversal, min/max, searching, sorting, reversal | [`1D_Array_all_code.c`](./1D_Array_all_code.c) |
+| 11 | **2D Arrays** | Multi-dimensional arrays, matrix addition, transpose | [`2D_Array_all_code.c`](./2D_Array_all_code.c) |
+
 
 
 
