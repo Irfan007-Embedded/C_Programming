@@ -17,6 +17,8 @@ A structured collection of C programs covering pointers, assignment operators, t
 | 9 | **Functions** | Function prototypes, all 4 call/return types, recursion | [`Functions_all_code.c`](./Functions_all_code.c) |
 | 10 | **1D Arrays** | Array traversal, min/max, searching, sorting, reversal | [`1D_Array_all_code.c`](./1D_Array_all_code.c) |
 | 11 | **2D Arrays** | Multi-dimensional arrays, matrix addition, transpose | [`2D_Array_all_code.c`](./2D_Array_all_code.c) |
+| 12 | **Strings** | Character arrays, `<string.h>` functions, palindrome, command parsing | [`Strings_all_code.c`](./Strings_all_code.c) |
+
 
 
 
