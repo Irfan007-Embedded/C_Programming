@@ -12,6 +12,8 @@ A structured collection of C programs covering pointers, assignment operators, t
 | 4 | **Bitwise Operators** | `&`, `|`, `^`, `~`, shifts (`<<`, `>>`), and masking | [`Bitwise_Operators_all_code.c`](./Bitwise_Operators_all_code.c) |
 | 5 | **Conditional Statements** | `if`, `if-else`, `else-if` ladder, nested conditions | [`If_Else_all_code.c`](./If_Else_all_code.c) |
 | 6 | **Switch-Case** | `switch`, `case`, `break`, `default`, state logic | [`Switch_Case_all_code.c`](./Switch_Case_all_code.c) |
+| 7 | **For Loop** | Entry-controlled iteration, series, counters, delay loops | [`For_Loop_all_code.c`](./For_Loop_all_code.c) |
+
 
 
 ## ⚙️ How to Run
