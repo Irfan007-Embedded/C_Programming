@@ -18,6 +18,12 @@ A structured collection of C programs covering pointers, assignment operators, t
 | 10 | **1D Arrays** | Array traversal, min/max, searching, sorting, reversal | [`1D_Array_all_code.c`](./1D_Array_all_code.c) |
 | 11 | **2D Arrays** | Multi-dimensional arrays, matrix addition, transpose | [`2D_Array_all_code.c`](./2D_Array_all_code.c) |
 | 12 | **Strings** | Character arrays, `<string.h>` functions, palindrome, command parsing | [`Strings_all_code.c`](./Strings_all_code.c) |
+| 13 | **Pointers Basics** | Address (`&`), dereference (`*`), swapping, call by reference | [`Pointers_Basics_all_code.c`](./Pointers_Basics_all_code.c) |
+| 14 | **Pointers & Arrays** | Pointer arithmetic (`ptr++`, `*(ptr+i)`), array traversal | [`Pointers_and_Arrays_all_code.c`](./Pointers_and_Arrays_all_code.c) |
+| 15 | **Pointers & Strings** | Character pointers (`char *ptr`), string operations via pointers | [`Pointers_and_Strings_all_code.c`](./Pointers_and_Strings_all_code.c) |
+| 16 | **Special & Double Pointers** | Double pointers (`**ptr`), `NULL`, `Wild`, `Dangling`, `void` / `const` pointers | [`Special_and_Double_Pointers_all_code.c`](./Special_and_Double_Pointers_all_code.c) |
+| 17 | **Function Pointers & DMA** | Function pointers, dynamic memory (`malloc`, `calloc`, `realloc`, `free`) | [`Function_Pointers_and_DMA_all_code.c`](./Function_Pointers_and_DMA_all_code.c) |
+
 
 
 
@@ -33,5 +39,6 @@ gcc Pointers_all_code.c -o app
 
 ## 👨‍💻 Author
 **Irfan** — [GitHub Profile](https://github.com)
+
 
 
