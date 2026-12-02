@@ -27,6 +27,9 @@ A structured collection of C programs covering pointers, assignment operators, t
 | 19 | **Dynamic Memory Management** | Heap allocation (`malloc`, `calloc`, `realloc`, `free`), memory leak prevention | [`Dynamic_Memory_Allocation_all_code.c`](./Dynamic_Memory_Allocation_all_code.c) |
 | 20 | **File Handling** | File I/O operations (`fopen`, `fclose`, `fgetc`, `fputc`, `fgets`, `fputs`, `fprintf`) | [`File_Handling_all_code.c`](./File_Handling_all_code.c) |
 | 21 | **Preprocessor & Macros** | `#define` object/function macros, `#ifdef`, `#if`, `#endif` | [`Macros_and_Preprocessor_all_code.c`](./Macros_and_Preprocessor_all_code.c) |
+| 22 | **Storage Classes** | Variable scope & lifetime (`auto`, `extern`, `static`, `register`) | [`Storage_Classes_all_code.c`](./Storage_Classes_all_code.c) |
+| 23 | **Type Qualifiers & Enum** | `const`, `volatile` (hardware/ISR safety), `enum` state machines | [`Qualifiers_and_Enum_all_code.c`](./Qualifiers_and_Enum_all_code.c) |
+
 
 
 
