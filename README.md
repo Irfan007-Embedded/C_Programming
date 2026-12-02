@@ -42,14 +42,20 @@ A structured collection of C programs covering pointers, assignment operators, t
 
 
 ## ⚙️ How to Run
-Uncomment any code block inside the respective `.c` file and compile via GCC:
-```bash
-gcc Pointers_all_code.c -o app
-./app
-```
+
+Each `.c` module contains multiple standalone programs organized inside multi-line comment blocks (`/* ... */`). To compile and execute any specific program:
+
+1. Open the desired topic file (e.g., `Pointers_Basics_all_code.c`, `Structures_and_Unions_all_code.c`, etc.).
+2. Uncomment the target code block (`/* ... */`) and ensure all other `main()` functions in that file remain commented.
+3. Compile and run using GCC:
+   ```bash
+   gcc <filename>.c -o app
+   ./app
+   ```
 
 ## 👨‍💻 Author
-**Irfan** — [GitHub Profile](https://github.com)
+**Irfan** — Embedded Systems & C Developer  
+🔗 [GitHub Profile](https://github.com)
 
 
 
