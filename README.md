@@ -25,6 +25,8 @@ A structured collection of C programs covering pointers, assignment operators, t
 | 17 | **Function Pointers & DMA** | Function pointers, dynamic memory (`malloc`, `calloc`, `realloc`, `free`) | [`Function_Pointers_and_DMA_all_code.c`](./Function_Pointers_and_DMA_all_code.c) |
 | 18 | **Structures & Unions** | `struct`, `union`, `typedef`, structure pointers (`->`), bit-fields | [`Structures_and_Unions_all_code.c`](./Structures_and_Unions_all_code.c) |
 | 19 | **Dynamic Memory Management** | Heap allocation (`malloc`, `calloc`, `realloc`, `free`), memory leak prevention | [`Dynamic_Memory_Allocation_all_code.c`](./Dynamic_Memory_Allocation_all_code.c) |
+| 20 | **File Handling** | File I/O operations (`fopen`, `fclose`, `fgetc`, `fputc`, `fgets`, `fputs`, `fprintf`) | [`File_Handling_all_code.c`](./File_Handling_all_code.c) |
+
 
 
 
